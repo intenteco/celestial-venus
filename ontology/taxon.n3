@@ -1,0 +1,16 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://ecopunk.org/entity/cosmos/celestial-venus> a eco:NaturalEmbodiment ;
+    dct:title "Celestial Venus (JPL 299)" ;
+    ocs:epistemicClass "Empirical" ;
+    eco:adultHeightM "2.0"^^xsd:decimal ;
+    eco:canopyWidthM "2.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-venus#socket_observe> ;
+    eco:hasSocket <https://ecopunk.org/entity/cosmos/celestial-venus#socket_ecological_couple> .
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+<https://ecopunk.org/entity/cosmos/celestial-venus> cosmos:jplNaifId 299 ; cosmos:meanRadiusKm "6051.8"^^xsd:decimal ; cosmos:obliquityDeg "177.36"^^xsd:decimal .
