@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 131904,
-    "path": "\\\\?\\C:\\github\\eco-intent\\celestial-venus\\dist\\celestial-venus.10d",
+    "path": "\\/?/<workspace>/eco-intent/celestial-venus/dist/celestial-venus.10d",
     "sha256": "178c6c594d7fadafddfd0ff6e9cc3573454f611c05b1651977c83a55a8852883"
   },
   "textures": {

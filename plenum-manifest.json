@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/cosmos/celestial-venus",
+  "@id": "https://ns.civics.au/ecopunk/entity/cosmos/celestial-venus",
   "slug": "celestial-venus",
   "title": "Celestial Venus (JPL 299)",
   "source_repo": "eco-intent",
